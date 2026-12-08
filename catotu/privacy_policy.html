@@ -44,8 +44,8 @@
     <h1>Privacy Policy</h1>
     <p class="meta">
       Catoku!<br />
-      Last updated: December 3, 2026<br />
-      Effective date: December 3, 2026
+      Last updated: December 8, 2026<br />
+      Effective date: December 8, 2026
     </p>
 
     <p>
@@ -64,11 +64,15 @@
 
     <h2>2. Information We Collect</h2>
     <h3 style="font-size:1rem;margin:1rem 0 0.5rem;">2.1 Information stored on your device</h3>
-    <p>The App may store the following categories of data locally (for example via iOS UserDefaults or equivalent on-device storage):</p>
+    <p>
+      The App may store the following categories of data locally on your device (for example via
+      iOS UserDefaults, the iOS Keychain, or equivalent on-device storage):
+    </p>
     <ul>
-      <li>Main-line and Daily puzzle progress, cleared levels, scores, lives, combo, and in-progress boards</li>
-      <li>Tool balances (such as auto-place / hint counts) and tutorial tip completion flags</li>
-      <li>Preference settings (sound, haptics, Strict Mode, Daily Reminder schedule)</li>
+      <li>Main-line and Daily puzzle progress, cleared levels, scores, lives, combo, and in-progress boards (including remaining free auto-place / hint charges for a level in progress)</li>
+      <li>Purchased credit balance and a local credit transaction history used to show purchases and spends in the App</li>
+      <li>Identifiers needed to fulfill consumable in-app credit purchases without double-granting (processed via Apple)</li>
+      <li>Tutorial tip completion flags and preference settings (sound, haptics, Strict Mode, Daily Reminder schedule)</li>
       <li>Onboarding completion state and similar product state needed to run the App</li>
     </ul>
     <p>This on-device data is used only to operate App features on your device. It is not uploaded by us to a Catoku! game server.</p>
@@ -78,10 +82,22 @@
       <li>Account profile data (name, password, or registration email)</li>
       <li>Precise location</li>
       <li>Advertising identifiers for cross-app tracking</li>
-      <li>Payment or subscription data (there are no in-app purchases in the current App)</li>
+      <li>Full payment card details (purchases are handled by Apple In-App Purchase; we do not receive your card number)</li>
       <li>Analytics events sent to third-party analytics SDKs</li>
       <li>Advertising or tracking SDKs</li>
     </ul>
+
+    <h3 style="font-size:1rem;margin:1rem 0 0.5rem;">2.2a In-app purchases</h3>
+    <p>
+      The App may offer consumable credit packs purchased through Apple’s In-App Purchase system.
+      Apple processes payment; we do not receive your full payment card details. After a successful
+      purchase, we store the resulting credit balance on your device (including in the iOS Keychain)
+      together with related fulfillment state so credits can be spent on optional gameplay helpers
+      (for example, revive one life, apply one hint, or auto-place one cat). Each level also provides
+      a limited number of free hint and auto-place uses that reset when you start or restart that
+      level; free uses are not a daily grant from our servers. There are no auto-renewing
+      subscriptions in the current App. Main-line and Daily levels are not locked behind purchases.
+    </p>
 
     <h3 style="font-size:1rem;margin:1rem 0 0.5rem;">2.3 Support communications</h3>
     <p>
@@ -134,9 +150,12 @@
     <h2>7. Retention and Deletion</h2>
     <p>
       Local App data remains on your device until you reset progress in Settings (where available),
-      clear App data through iOS, or delete the App. Uninstalling the App removes locally stored
-      progress associated with that installation. Support emails we receive are retained only as
-      needed to handle your request and for legitimate business or legal purposes.
+      clear App data through iOS, or delete the App. Using Reset Progress clears puzzle progress and
+      related gameplay state, but keeps purchased credit balance on device so you do not lose
+      consumable credits you already bought. Uninstalling the App removes locally stored App data
+      associated with that installation (including Keychain items for this App, subject to iOS
+      behavior). Support emails we receive are retained only as needed to handle your request and
+      for legitimate business or legal purposes.
     </p>
 
     <h2>8. International Users</h2>
